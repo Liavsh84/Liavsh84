@@ -1,16 +1,28 @@
-## Hi there 👋
+![Liav Shlezinger — Cybersecurity & GRC Practitioner. Learn. Build. Share.](assets/profile-banner.svg)
 
-<!--
-**Liavsh84/Liavsh84** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+## About
 
-Here are some ideas to get you started:
+I'm a cybersecurity and GRC practitioner with a background in security operations, information security management, governance, risk and compliance.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+This is a space for practical resources, useful tools, professional research and continuous learning. I'm particularly interested in connecting governance and risk management with the technical realities of cybersecurity.
+
+## Areas of interest
+
+- Governance, risk and compliance
+- Cybersecurity and security engineering
+- Security automation and practical tooling
+- AI security and governance
+- Privacy and data protection
+- Incident response and security operations
+
+## Projects & resources
+
+I'm building independent tools, frameworks and guides designed to address practical cybersecurity and GRC challenges. New resources will be added here as they become available.
+
+## Connect
+
+[LinkedIn](https://www.linkedin.com/in/liav-shlezinger-660606129)
+
+---
+
+*Learn. Build. Share.*
