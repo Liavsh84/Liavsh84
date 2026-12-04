@@ -1,4 +1,4 @@
-![Liav Shlezinger — Cybersecurity & GRC Practitioner. Learn. Build. Share.](assets/profile-banner.svg)
+![Liav Shlezinger — Cybersecurity & GRC Practitioner. Bridging Governance, Risk and Technology.](assets/profile-banner.svg)
 
 ## About
 
@@ -25,4 +25,4 @@ I'm building independent tools, frameworks and guides designed to address practi
 
 ---
 
-*Learn. Build. Share.*
+*Bridging Governance, Risk and Technology.*
